@@ -1,0 +1,28 @@
+Copyright (c) 2026 Abhishek Pal
+
+All rights reserved.
+
+1. Ownership
+This repository and its contents, including but not limited to source code, documentation, and original assets, are the exclusive property of the author unless otherwise stated.
+
+2. Restrictions
+No part of the original work in this repository may be copied, modified, distributed, sublicensed, or used in any form without explicit prior written permission from the author.
+
+3. Third-Party Components and Open Source Dependencies
+This repository may include or depend on third-party libraries, frameworks, assets, or resources that are licensed under their respective open-source or public licenses (including but not limited to MIT, Apache License 2.0, Creative Commons licenses, etc.).
+
+All such third-party components:
+- Remain the property of their respective authors
+- Are governed exclusively by their original licenses
+- May be freely used, copied, modified, and distributed in accordance with those licenses
+
+4. Implicit Attribution and License Notice
+Use of standard package managers (such as npm, Maven, Go modules, etc.) and inclusion of dependency manifests (e.g., package.json, go.mod, pom.xml) shall constitute sufficient attribution for third-party dependencies.
+
+No additional per-file attribution is required unless explicitly mandated by the original license of a specific component.
+
+5. Separation of License Scope
+This license applies only to original code and assets created for this repository. It does not override, restrict, or reinterpret any third-party license.
+
+6. Disclaimer
+This software is provided "as is", without warranty of any kind, express or implied.
