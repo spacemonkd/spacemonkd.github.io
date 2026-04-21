@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta chartset="utf-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Abhishek Pal</title>
     <meta name="description" content="Developer, distributed systems and random facts enthusiast.">
@@ -18,13 +18,135 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@200&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
     <link href="index.css" rel="stylesheet">
+    <script src="js/svg-loader.js" type="text/javascript"></script>
   </head>
   <body>
-    <nav id="topbar">
-      <a href="/">home</a>
-      <a href="/blog">blog</a>
-      <a href="/career">career</a>
-      <a href="/projects">projects</a>
+    <nav>
+      <a href="/" class="highlight">home</a>
+      <a href="/blog" class="highlight">blog</a>
+      <a href="/career" class="highlight">career</a>
+      <a href="/projects" class="highlight">projects</a>
     </nav>
+    <div class="introduction">
+      <h1>abhishek pal</h1>
+      <p class="context">engineer at cloudera | bangalore, india</p>
+      <p class="content short">
+        i’m a full-stack engineer focused on distributed systems and infrastructure.
+        i contribute to open source - building scalable solutions, and enjoy digging into complex problems and debugging them end to end.
+        outside of work, i’m usually exploring random topics, watching documentaries, or playing video games.
+      </p>
+    </div>
+
+    <hr>
+
+    <div class="career">
+      <header>
+        <h2>
+          <span class="highlight focused no-underline">//</span>career
+        </h2>
+        <a href="/career" class="link-group highlight focused">
+          all career
+          <span class="svg-icon link-arrow" data-src="assets/arrow.svg"></span>
+        </a>
+      </header>
+
+      <div class="stack">
+        <a href="https://cloudera.com" target="_blank" class="card-link">
+          <div class="card-row">
+            <div class="card-content">
+              <h3 class="card-title">cloudera</h3>
+              <p class="card-subtitle">
+                software engineer
+                <span class="card-subtle"> · jun 2022 - present</span>
+              </p>
+              <p class="card-description">
+                building the future of large scale storage.
+              </p>
+            </div>
+            <span class="svg-icon card-icon" data-src="assets/arrow.svg"></span>
+          </div>
+        </a>
+
+        <a href="https://www.highradius.com/" target="_blank" class="card-link">
+          <div class="card-row">
+            <div class="card-content">
+              <h3 class="card-title">highradius</h3>
+              <p class="card-subtitle">
+                engineering intern
+                <span class="card-subtle"> · jan 2021 - may 2022</span>
+              </p>
+              <p class="card-description">
+                built risk prediction and account management products.
+              </p>
+            </div>
+            <span class="svg-icon card-icon" data-src="assets/arrow.svg"></span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="projects">
+      <header>
+        <h2>
+          <span class="highlight focused no-underline">//</span>projects
+        </h2>
+        <a href="/projects" class="link-group highlight focused">
+          all projects
+          <span class="svg-icon link-arrow" data-src="assets/arrow.svg"></span>
+        </a>
+      </header>
+
+      <div class="stack">
+        <a href="https://github.com/apache/ozone/pulls?q=is%3Apr+author%3Aspacemonkd" target="_blank" class="card-link">
+          <div class="card-row">
+            <div class="card-content">
+              <h3 class="card-title">apache ozone</h3>
+              <p class="card-subtitle">
+                committer
+              </p>
+              <p class="card-description">
+                a scalable, distributed storage system for big data.
+              </p>
+            </div>
+            <span class="svg-icon card-icon" data-src="assets/arrow.svg"></span>
+          </div>
+        </a>
+
+        <a href="https://github.com/apache/ratis/pulls?q=is%3Apr+author%3Aspacemonkd" target="_blank" class="card-link">
+          <div class="card-row">
+            <div class="card-content">
+              <h3 class="card-title">apache ratis</h3>
+              <p class="card-subtitle">
+                contributor
+              </p>
+              <p class="card-description">
+                a java implementation of raft consensus algorithm.
+              </p>
+            </div>
+            <span class="svg-icon card-icon" data-src="assets/arrow.svg"></span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="contacts">
+      <header>
+        <h2>
+          <span class="highlight focused no-underline">//</span>contact
+        </h2>
+      </header>
+      <nav class="context small left-aligned">
+        <a href="https://x.com/spacemonkd" target="_blank">x.com</a>
+        <a href="https://github.com/spacemonkd" target="_blank">github</a>
+        <a href="https://linkedin.com/in/abhishekpal2001" target="_blank">linkedin</a>
+      </nav>
+    </div>
   </body>
+  <script>
+    loadSVGs();
+  </script>
 </html>
